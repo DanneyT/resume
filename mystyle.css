@@ -1,0 +1,80 @@
+/* style sheet for Danney Tubb's personal resume website
+
+    // COLOR SCHEME //
+    Gunmetal #042323
+    Night #121313
+    Teal #018286
+    Dark-Green #001F1E
+    Light-Sea-Green #0CB4B2
+    */
+
+<link rel="stylesheet" href="mystyle.css">
+
+  <style>
+  body {
+    background-color: #042323;
+    }
+    header {
+      text-align: center;
+      background: url("images/other_image.png");
+      background-size: cover;
+      color: white;
+      background-repeat: no-repeat;
+    }
+    a:link {
+      color: #018286;
+
+    }
+    a:visited {
+        color: #0CB4B2;
+    }
+    a:hover {
+      color: #001F1E;
+    }
+    a:active {
+      color: red;
+
+
+    }
+    h1 {
+      font-size: 70px;
+    }
+    img {
+      margin: 40px 0px 0px 0px;
+      border: 7px solid white;
+      border-radius: 20px;
+    }
+    ul {
+      padding: 10px;
+      background: rgba(0,0,0,0.4);
+    }
+    li {
+      display: inline;
+      padding: 0px 10px 0px 10px;
+    }
+    article {
+      max-width: 500px;
+      padding: 20px;
+      margin: 0 auto;
+      color:#018286;
+    }
+    @media (max-width: 500px) {
+      h1 {
+        font-size: 36px;
+        padding: 5px;
+    }
+    li {
+        padding: 5px;
+        display: block;
+    }
+    a:visited {
+        color: red;
+
+    }
+  </style>
+  style="background-color: #042323;>
+</head>
+  <header>
+    <img src="images/picture_of_me.jpg" width="170px"></a>
+    <h1>Danney Tubbs</h1>
+</body>
